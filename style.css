@@ -1,0 +1,83 @@
+:root {
+    --background-color-light: #ffffff;
+    --text-color-light: #333333;
+    --header-bg-light: #f0f0f0;
+    --footer-bg-light: #e0e0e0;
+    --button-bg-light: #007bff;
+    --button-text-light: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color-light);
+    color: var(--text-color-light);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+    --background-color-light: #1a1a1a;
+    --text-color-light: #e0e0e0;
+    --header-bg-light: #333333;
+    --footer-bg-light: #222222;
+    --button-bg-light: #66b3ff;
+    --button-text-light: #1a1a1a;
+}
+
+header {
+    background-color: var(--header-bg-light);
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+header h1 {
+    margin: 0;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: var(--button-bg-light);
+    color: var(--button-text-light);
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: var(--background-color-light); /* Ensure main also respects theme */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+body.dark-mode main {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--text-color-light);
+}
+
+footer {
+    background-color: var(--footer-bg-light);
+    padding: 15px;
+    text-align: center;
+    margin-top: 40px;
+    transition: background-color 0.3s ease;
+}
